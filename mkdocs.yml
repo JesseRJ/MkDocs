@@ -2,6 +2,7 @@ site_name: Portfolio
 site_description: A collection of projects and other work i have done.
 site_url: https://sitename.example
 theme:
+  language: nl
   name: material
   font:
     text: Montserrat
@@ -36,7 +37,6 @@ theme:
         name: Light mode
       primary: blue
       accent: deep orange
-  
 
 nav:
   - Home: index.md
@@ -47,18 +47,12 @@ nav:
     # - Design Document: Dark Tech/DesignDocument.md
     - Analysis:
       - Ethical Analysis v2.0: Dark Tech/Analysis/Uninhabitability.md
-    - DevLog:
-      - Sprint 1 - Design process: Dark Tech/DevLog/Sprint1.md
-      - Sprint 2 - Society 5.0: Dark Tech/DevLog/Sprint2.md
-      # - Sprint 3 - : Dark Tech/DevLog/Sprint3.md
-      # - Sprint 4 - : Dark Tech/DevLog/Sprint4.md
-      # - Final Reflection: Dark Tech/DevLog/Reflection.md
+    - DevLog: 
+      - Mijn werk: Dark Tech/DevLog/DevLog.md
+      - Feedback: Dark Tech/DevLog/FeedBack.md
 
 markdown_extensions:
   - attr_list
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -76,3 +70,10 @@ markdown_extensions:
 
 extra:
   copyright: Copyright &copy;
+  alternate:
+    - name: Nederlands
+      link: /nl/
+      lang: nl
+    - name: English
+      link: /en/ 
+      lang: en
