@@ -2,8 +2,6 @@
 
 ## Sprint 1
 
-This was the very first sprint where we as a team had to start to get to know each other and had to begin with a direction for the project. During the Sprint we made the base concept of the provocatype we wanted to work on and did an individual analysis on a topic related to the project. For me that analysis was about uninhabitability and it can be found [here](../Analysis/Uninhabitability.md)
-
 Dit was de eerste sprint waarin we de opzet van het project uitwilde werken en elkaar leerde kennen. Tijdens de sprint hebben we de basis van het project bedacht om het echt te bouwen in Sprint 2. Om deze basis te leggen hebben we een brainstorm sessie gedaan, een prototype gemaakt en een analyse gemaakt ter ondersteuing van een onderdeel van het project. Mijn analyse is [hier](../Analysis/Uninhabitability.md) te vinden.
 
 *INSERT VIDEO or FOTO(s)*
@@ -11,8 +9,45 @@ Dit was de eerste sprint waarin we de opzet van het project uitwilde werken en e
 
 ### Wat heb ik gedaan?
 
+Tijdens de start van het project nam ik samen met de andere N3 de leiding van het team aangezien hij zelf meer ervaring had met het concept Creative Technologist en ik met werk als een DevOps Engineer bij een bedrijf. Ik nam de taak op om dingen in te richten zoals het sprint bord en reviews. Het was natuurlijk ook belangrijk om een samenwerkings contract op te stellen zodat er goede afspraken van te voren worden gemaakt met elkaar over hoe we samen werken. Om dit op te stellen heb ik gebruik gemaakt van LaTeX, maar helaas kon niet iedereen dit waarderen en heb ik ook een Word versie gemaakt die iedereen kon ondertekenen.
+
+
+Daarnaast zou ik ook beginnen met het leiden van de brieving met de opdracht gever. Hiervoor heb ik eerst wat vragen opgesteld die ervoor zouden zorgen dat we de opdracht beter zouden begrijpen. Omdat iedereen door de vragen een beter beeld moet hebben over het project heb ik ze besproken met mijn team genoten. Er kwamen in de meeting extra vragen naarboven en moest, i.v.m. de korte meetings tijd, wat vragen schrappen. Daarbij heb ik gekeken naar de vragen en gekeken naar vragen die voor de teamgenoten ook duidelijkheid zouden geven.
+
+![Pre-Brieving vragen](./assets/Pre-BriefVragen.png){align=left}
+/// caption
+Pre-Brieving vragen
+///
+
+Uit deze informatie zijn we verder gegaan met het maken van ideeën. Waar ik mee kwam is om eerst even een paar tekeningen te maken om te zien wat voor verschillende ideeën we zouden hebben die we konden combineren. Hier ben ik zelf voor een schets gaan maken in een cartoon form kijken naar de volgorde van de ervaring. Dus niet zo zeer wat er allemaal in zat maar om na te denken over hoe we ervoor konden zorgen dat een gebruiker na de ervaring zou nadenken over het gebruik van smart technologie.
+
+![Idee voor de ervarings volgorde](./assets/){align=left}
+/// caption
+Idee voor de ervarings volgorde
+///
+
+Uit de ideeën zijn we 2 verschillende mini versies gaan maken van de kamer die we wouden gaan maken. Hiervoor had ik het idee om te splitten in 2 groupen, waarbij de andere N3 en ik een N2 in het team zouden hebben. De reden hiervoor was om zo de N2s mee te nemen in ons denk process en ook om te zien wat hun al wisten en waar ze hulp bij nodig zouden hebben. Ik heb toen met de N2 het volgende gemaakt, waarbij we zijn gaan kijken naar wat er allemaal aangesloten kon worden als een smart apparaat en wat er mogelijk gebruikt kon worden door ons in de ervaring.
+
+![Idee voor de ervarings volgorde](./assets/MiniDesign1.png){align=left}
+/// caption
+Mini design 2
+///
+![Idee voor de ervarings volgorde](./assets/MiniDesign2.png){align=right}
+/// caption
+Mini design 2
+///
+
+Tijdens het bedenken van de ideeën ben ik ook een [analyse](../Analysis/Uninhabitability.md) gaan maken over onleefbaarheid binnen je huis. De analyse heeft geholpen met een beter beeld te krijgen over hoe we de ervaring konden inrichten om de gebruiker een ongemakkelijk gevoel te geven, wat dan mogelijk zou kunnen werken om de gebruiker aan het denken te zetten na de ervaring.
+
+Na wat brainstorm sessie zijn was ons project idee duidelijk. We zouden een kamer maken waarbij we een verhaal zouden plakken dat een Smart Home Systeem aangestuurd door een AI, dat zou helpen met het huishouden, de standaard zou zijn in ieder huishouden. Maar de AI was klaar met de luiheid van de gebruiker en zou laten zien wat de AI eigenlijk allemaal kon doen binnen het huis, om zo de gebruiker te laten zien wat er gebeurd als je de controle van je Smart Home Systeem zou afstaan aan een AI en dus de controle verliest.
+
+Met dit idee als visie heb ik een meeting ingepland om een sprint bord te maken en wat taken te verdelen. Ik heb hiervoor gekeken naar wat iedereen kon en wat ze vanuit de opleiding moesten doen binnen het project. Hierop heb ik de taken verdeeld en kreeg het teamslid dat AI deed de taak om voor de AI te zorgen, en samen te werken met een software engineer die meer van AI wou weten en het dashboard/video zou maken. Daarnaast heb ik de Embedded dingen verdeeld onder de Embedded engineer en mijzelf. De andere N3 kreeg de opdracht om tijdes de sprint de rand zaken op te pakken en verder te denken over het concept van de interactie, aangezien hij meer wist van het concept Creative Technologist.
 
 ### Wat heb ik geleerd?
+
+Wat ik in deze sprint heb geleerd is dat er nog veel te leren is binnen het concept Creative Technologist. Voor mij is het de eerste keer dat ik hier over hoor en heb ik dus veel om in te halen als een N3. Om daar meer van te leren heb ik tussen alles door wat gelezen over wat het inhoud om zo meer kennis ervan op te doen en dit toe te kunnen passen tijdens het project. Dit is tijdens deze sprint alleen niet echt gelukt, omdat ik er nog net iets te weining over begreep en mis meer tijd had kunnen besteden aan het lezen van informatie erover om zo een beter resulaat te kunnen leveren.
+
+Daarnaast ben ik blij met hoe ik het verder heb opgepakt al had er iets meer tijd in het opzetten van het Sprint bord kunnen zitten. Het sprint bord was nu opgezet met GitLab en dit werkte toch iets minder goed dan ik had gehoopt, maar er was niet echt een goed en gratis alternatief om te gebruiken (naar mijn geweten). Daarnaast is het een goed idee geweest om deze sprint te gebruiken om voledig in het idee te duiken en dit uit te werken, zo konden we ook als team iets meer van elkaars sterke punten zien om in de volgende sprint te gebruiken.
 
 [Sprint Feedback](../DevLog/FeedBack.md#sprint-1)
 
@@ -21,7 +56,7 @@ Dit was de eerste sprint waarin we de opzet van het project uitwilde werken en e
 Tijdens Sprint 2 zijn we aan de slag gegaan met het verwerken van de ideeën om iets neer te kunnen zetten voor het event Society 5.0. Mijn taak hierin was het verzorgen van de lichten en het overzicht houden om klaar te zijn voor Society 5.0. Tijdens het event konden we een test uitvoeren met gebruikers en hebben we veel geleerd over wat er verbeterd kon worden aan de instalatie.
 
 *INSERT VIDEO or FOTO(s)*
-<!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
+<video width="300" height="100"  controls> <source src="../assets/SocietyVid1.mp4" type="video/mp4"> </video>
 
 ### Wat heb ik gedaan?
 
