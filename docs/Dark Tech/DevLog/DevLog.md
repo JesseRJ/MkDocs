@@ -1,0 +1,116 @@
+# DevLog
+
+## Sprint 1
+
+Dit was de eerste sprint waarin we de opzet van het project uitwilde werken en elkaar leerde kennen. Tijdens de sprint hebben we de basis van het project bedacht om het echt te bouwen in Sprint 2. Om deze basis te leggen hebben we een brainstorm sessie gedaan, een prototype gemaakt en een analyse gemaakt ter ondersteuing van een onderdeel van het project. Mijn analyse is [hier](../Analysis/Uninhabitability.md) te vinden.
+
+*INSERT VIDEO or FOTO(s)*
+<!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
+
+### Wat heb ik gedaan?
+
+Tijdens de start van het project nam ik samen met de andere N3 de leiding van het team aangezien hij zelf meer ervaring had met het concept Creative Technologist en ik met werk als een DevOps Engineer bij een bedrijf. Ik nam de taak op om dingen in te richten zoals het sprint bord en reviews. Het was natuurlijk ook belangrijk om een samenwerkings contract op te stellen zodat er goede afspraken van te voren worden gemaakt met elkaar over hoe we samen werken. Om dit op te stellen heb ik gebruik gemaakt van LaTeX, maar helaas kon niet iedereen dit waarderen en heb ik ook een Word versie gemaakt die iedereen kon ondertekenen.
+
+
+Daarnaast zou ik ook beginnen met het leiden van de brieving met de opdracht gever. Hiervoor heb ik eerst wat vragen opgesteld die ervoor zouden zorgen dat we de opdracht beter zouden begrijpen. Omdat iedereen door de vragen een beter beeld moet hebben over het project heb ik ze besproken met mijn team genoten. Er kwamen in de meeting extra vragen naarboven en moest, i.v.m. de korte meetings tijd, wat vragen schrappen. Daarbij heb ik gekeken naar de vragen en gekeken naar vragen die voor de teamgenoten ook duidelijkheid zouden geven.
+
+![Pre-Brieving vragen](./assets/Pre-BriefVragen.png){align=left}
+/// caption
+Pre-Brieving vragen
+///
+
+Uit deze informatie zijn we verder gegaan met het maken van ideeën. Waar ik mee kwam is om eerst even een paar tekeningen te maken om te zien wat voor verschillende ideeën we zouden hebben die we konden combineren. Hier ben ik zelf voor een schets gaan maken in een cartoon form kijken naar de volgorde van de ervaring. Dus niet zo zeer wat er allemaal in zat maar om na te denken over hoe we ervoor konden zorgen dat een gebruiker na de ervaring zou nadenken over het gebruik van smart technologie.
+
+![Idee voor de ervarings volgorde](./assets/){align=left}
+/// caption
+Idee voor de ervarings volgorde
+///
+
+Uit de ideeën zijn we 2 verschillende mini versies gaan maken van de kamer die we wouden gaan maken. Hiervoor had ik het idee om te splitten in 2 groupen, waarbij de andere N3 en ik een N2 in het team zouden hebben. De reden hiervoor was om zo de N2s mee te nemen in ons denk process en ook om te zien wat hun al wisten en waar ze hulp bij nodig zouden hebben. Ik heb toen met de N2 het volgende gemaakt, waarbij we zijn gaan kijken naar wat er allemaal aangesloten kon worden als een smart apparaat en wat er mogelijk gebruikt kon worden door ons in de ervaring.
+
+![Idee voor de ervarings volgorde](./assets/MiniDesign1.png){align=left}
+/// caption
+Mini design 2
+///
+![Idee voor de ervarings volgorde](./assets/MiniDesign2.png){align=right}
+/// caption
+Mini design 2
+///
+
+Tijdens het bedenken van de ideeën ben ik ook een [analyse](../Analysis/Uninhabitability.md) gaan maken over onleefbaarheid binnen je huis. De analyse heeft geholpen met een beter beeld te krijgen over hoe we de ervaring konden inrichten om de gebruiker een ongemakkelijk gevoel te geven, wat dan mogelijk zou kunnen werken om de gebruiker aan het denken te zetten na de ervaring.
+
+Na wat brainstorm sessie zijn was ons project idee duidelijk. We zouden een kamer maken waarbij we een verhaal zouden plakken dat een Smart Home Systeem aangestuurd door een AI, dat zou helpen met het huishouden, de standaard zou zijn in ieder huishouden. Maar de AI was klaar met de luiheid van de gebruiker en zou laten zien wat de AI eigenlijk allemaal kon doen binnen het huis, om zo de gebruiker te laten zien wat er gebeurd als je de controle van je Smart Home Systeem zou afstaan aan een AI en dus de controle verliest.
+
+Met dit idee als visie heb ik een meeting ingepland om een sprint bord te maken en wat taken te verdelen. Ik heb hiervoor gekeken naar wat iedereen kon en wat ze vanuit de opleiding moesten doen binnen het project. Hierop heb ik de taken verdeeld en kreeg het teamslid dat AI deed de taak om voor de AI te zorgen, en samen te werken met een software engineer die meer van AI wou weten en het dashboard/video zou maken. Daarnaast heb ik de Embedded dingen verdeeld onder de Embedded engineer en mijzelf. De andere N3 kreeg de opdracht om tijdes de sprint de rand zaken op te pakken en verder te denken over het concept van de interactie, aangezien hij meer wist van het concept Creative Technologist.
+
+### Wat heb ik geleerd?
+
+Wat ik in deze sprint heb geleerd is dat er nog veel te leren is binnen het concept Creative Technologist. Voor mij is het de eerste keer dat ik hier over hoor en heb ik dus veel om in te halen als een N3. Om daar meer van te leren heb ik tussen alles door wat gelezen over wat het inhoud om zo meer kennis ervan op te doen en dit toe te kunnen passen tijdens het project. Dit is tijdens deze sprint alleen niet echt gelukt, omdat ik er nog net iets te weining over begreep en mis meer tijd had kunnen besteden aan het lezen van informatie erover om zo een beter resulaat te kunnen leveren.
+
+Daarnaast ben ik blij met hoe ik het verder heb opgepakt al had er iets meer tijd in het opzetten van het Sprint bord kunnen zitten. Het sprint bord was nu opgezet met GitLab en dit werkte toch iets minder goed dan ik had gehoopt, maar er was niet echt een goed en gratis alternatief om te gebruiken (naar mijn geweten). Daarnaast is het een goed idee geweest om deze sprint te gebruiken om voledig in het idee te duiken en dit uit te werken, zo konden we ook als team iets meer van elkaars sterke punten zien om in de volgende sprint te gebruiken.
+
+[Sprint Feedback](../DevLog/FeedBack.md#sprint-1)
+
+## Sprint 2
+
+Tijdens Sprint 2 zijn we aan de slag gegaan met het verwerken van de ideeën om iets neer te kunnen zetten voor het event Society 5.0. Mijn taak hierin was het verzorgen van de lichten en het overzicht houden om klaar te zijn voor Society 5.0. Tijdens het event konden we een test uitvoeren met gebruikers en hebben we veel geleerd over wat er verbeterd kon worden aan de instalatie.
+
+*INSERT VIDEO or FOTO(s)*
+<video width="300" height="100"  controls> <source src="../assets/SocietyVid1.mp4" type="video/mp4"> </video>
+
+### Wat heb ik gedaan?
+
+De lichten waren een belangrijk onderdeel van de ervaring. De reden hiervoor was is dat het een goed beeld kon geven dat sommige apparaten zoals lichten die slim gemaakt worden toch gevaarlijk kunnen zijn. Tijdens het schrijven van de analyse uit Sprint 1 ben ik wel gaan kijken naar wat voor onderdelen dit konden zijn en vond ik het zelf fijn om bij de hardware te blijven. Ik ben toen op de lichten gekomen, omdat ik zelf eerst ook niet dacht dat deze schadelijk konden zijn, maar daar denk ik nu wel anders over.
+
+Voor de lichten heb ik gekeken naar wat ik het beste kon gebruiken en ben ik op een LED strip gekomen. Veel mensen beginnen vaak met het aansluiten en slim maken van een LED strip, maar zien daar misschien niet het gevaar in. Ik vond het dan ook een goed idee om dit onderdeel te maken van de instalatie.
+
+Eindelijk is het event aan gekomen. Society 5.0. De andere N3 en ik vonden het wel handig om voor het event nog even samen te komen en een test uit te voeren dat alles nog werkte, ook omdat we de andere wouden laten zien hoe de "Woonkamer" in en uitelkaar gehaald kon worden. Op dat moment moest ik zelf nog wat fine tunen zoals het aantal leds dat aan moets en om te checken of alles nog goed werkte. Helaas had mijn laptop er even geen zin in en zaten we bijna zonder licht, maar uiteindelijk heb ik het kunnen fixen en is alles goed gekomen.
+
+### Wat heb ik geleerd?
+
+Wat ik tijdens De sprint heb geleerd is dat onschuldige dingen zoals een LED strip gevaarlijk kunnen zijn als ze slim worden gemaakt. Zelf dacht ik hier namelijk eerst ook niet overna en heb ik zelf een Smart Light in mijn slaapkamer. Nu zit die in een lamp als peer en als iemand hier dan iets mee zou doen, kan ik gewoon de stekker er uithalen. Maar toch ga ik wel denken wat als ik dat niet kan doen? Wat ga ik dan doen?
+
+Daarnaast was het wel verstandig geweest om de fine tuning eerder te doen. Nu was het nog net dat ik alles goed kon krijgen, maar dat was wel een stress moment. In het vervolg kan ik dan ook beter een eerder moment inplannen om alles te fine tunen zodat er wel iets is dat gewoon al goed werkt. Ik kan dan later altijd nog proberen om wat extra's toe te voegen of te verbeteren, maar als dit dan niet werkt is er geen stress.
+
+Van Society heb ik veel geleerd over dat field testen echt belangrijk is. Vanuit mijn persoonlijke werk ervaring weet ik al dat testen belangrijk is maar field testing is toch wel iets anders. Wat ik gewend ben is om onderdelen van mijn code te testen en uit eindelijk een grote test te doen om te zien of het werkt, maar een field test is toch iets anders. Je moet soms moeite doen om mensen willend te krijgen om je prototype te testen, en je haalt er veel meer uit. Society 5.0 heeft een goed beeld gegeven over dat je veel meer kan met een test waarbij mensen zonder kennis over het project deelnemen. Ze geven vaak hun eigen kijk erop en komen soms met frisse ideeën.
+
+[Sprint Feedback](../DevLog/FeedBack.md#sprint-2)
+
+## Sprint 3
+
+Sprint 3 was een sprint waarin we de test resultaten van Society 5.0 en extra ideeën zijn gaan uitwerken. De eerste week was een week waarin we vooral zijn gaan brainstormen en gaan bedenken wat we zouden verbeteren. De week daarna was om te focusen op de verbeterpunten en deze uit te werken tot iets dat getest kon worden in de 3de week. In deze week hadden we besloten om een test te doen met alle onderdelen bij elkaar. Dit was een test zonder gebruikers, omdat we eerst wouden weten of alles goed zou werken wat we hadden aangepast. In die week hebben we toen ook besloten om de komende 3 weken, waarvan er 1 van sprint 3 was en de andere 2 van sprint 4, te gebruiken om het eind provocatype neer te zetten en het advies rapport af te hebben.
+
+*INSERT VIDEO or FOTO(s)*
+<!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
+
+### Wat heb ik gedaan?
+
+Zelf kwam ik erop om nog even goed weer bijelkaar te zitten en te kijken naar de test resultaten die we hadden gekregen uit Society 5.0. Hiervoor heb ik een moment ingepland met het team om dit te doen. Tijdens de meeting heb ik ook de leiding hierin genomen, dit was een mooi moment om aan mijn leiderschap te werken. Uit de meeting zijn toen wat ideeën gekomen die we later tijdens de Sprint planning hebben uitgewerkt in kaartjes. Ik heb gekeken naar wat de ideeën waren en de andere geholpen met het maken van de kaartjes voor hun eigen onderdeel. Natuurlijk heb ik zelf mijn eigen kaartjes gemaakt, en die voor teamgenoten die niet aanwezig waren.
+
+De 2de week was eigenlijk werken aan de onderdelen. Zelf had ik weer het licht op mij genomen. Tijdens de bespreking kwam eruit dat er nog wat meer interactie/afleiding moest zijn voor de gebruiker. Dit wouden wij deels doen door een fel licht te gebruiken in de instalatie. Het lag aan mij om een geschikt licht te vinden en deze dan aan te sluiten aan de LED Strip controler. Na wat zoek werk stote ik toevallig op een lamp bij de action en heb ik deze aangesloten op de controler. Ik heb bij het maken een teamlid gevraagd om te checken of alles er goed uit zag en vervolgens wat aanpassingen gedaan waar nodig.
+
+We zijn in week 3 gaan testen. Tijdens deze test zijn de N3 en ik gaan kijken naar een mogelijk planning voor Sprint 4 en kwamen we eruit dat het handig zou zijn om het provocatype 2 weeken voor de kerst vakantie nog eens te testen en de week ervoor af te hebben. Dit was handig omdat we dan niet na de vakantie heel druk moesten zijn met testen de dag voor de oplevering. Nu zouden we rust hebben om alles op te zetten en nog een finale test te doen, en eventueel kleine extratjes toe te voegen.
+
+### Wat heb ik geleerd?
+
+In de Sprint heb ik geleerd dat het itteratief werken wel fijn is. We zijn in de sprint eigenlijk begonnen met het verbeteren van wat we al hadden en daarna een week te gebruiken om te werken en daarna een test te doen. Door de test zijn we ook achter wat verbeter punten gekomen en hebben we die ook gelijk kunnen plannen.
+
+Wat ik ook fijn vind is om te sparren met de ander N3. Hij heeft iets meer ervaring als Creative Technologist, maar ik heb weer meer real live software werk ervaring. We kunnen dit goed combineren en zo het team aansturen en alles plannen. Ik denk dan ook dat daar mijn sterkste kant licht.
+
+Waar ik nog wel iets meer aan kan werken is het balanseren van de project en de normale studio opdrachten. Ik merk dat ik snel meer focus leg op het project dan de normale studio opdrachten. Dit is ook een punt dat we allemaal hebben besproken en ervoor hebben gekozen om de kerst vakantie te gebruiken om te kunnen focusen op kleine verbeter punten van het project. Maar voornamelijk naar de studio opdrachten.
+
+[Sprint Feedback](../DevLog/FeedBack.md#sprint-3)
+
+## Sprint 4
+
+
+*INSERT VIDEO or FOTO(s)*
+<!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
+
+### Wat heb ik gedaan?
+
+
+### Wat heb ik geleerd?
+
+
+[Sprint Feedback](../DevLog/FeedBack.md#sprint-4)
