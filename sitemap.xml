@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://sitename.example/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://sitename.example/Projects/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://sitename.example/Dark%20Tech/About/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://sitename.example/Dark%20Tech/Analysis/Uninhabitability/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://sitename.example/Dark%20Tech/DevLog/DevLog/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://sitename.example/Dark%20Tech/DevLog/FeedBack/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://sitename.example/Dark%20Tech/DevLog/Overview/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+</urlset>
