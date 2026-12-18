@@ -2,7 +2,7 @@
 
 This project was for a Studio named 'Dark Tech'. Its main focus was to have us students look at the ethical side of technology and then go deeper into the negative side or dark side.
 
-On this page the process of the project Dark Tech can be found. The [DevLog](./DevLog/Sprint1.md) gives an overview of all the events and my work during this project, reflections on the work and the final delivered provocatype.
+On this page the process of the project Dark Tech can be found. The [DevLog](./DevLog/DevLog/#sprint-1) gives an overview of all the events and my work during this project, reflections on the work and the final delivered provocatype.
 
 ## Project - Punishing Home
 

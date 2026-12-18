@@ -13,25 +13,25 @@ Tijdens de start van het project nam ik samen met de andere N3 de leiding van he
 
 Daarnaast zou ik ook beginnen met het leiden van de brieving met de opdracht gever. Hiervoor heb ik eerst wat vragen opgesteld die ervoor zouden zorgen dat we de opdracht beter zouden begrijpen. Omdat iedereen door de vragen een beter beeld moet hebben over het project heb ik ze besproken met mijn team genoten. Er kwamen in de meeting extra vragen naarboven en moest, i.v.m. de korte meetings tijd, wat vragen schrappen. Daarbij heb ik gekeken naar de vragen en gekeken naar vragen die voor de teamgenoten ook duidelijkheid zouden geven.
 
-![Pre-Brieving vragen](./assets/Pre-BriefVragen.png){align=left}
+![Pre-Brieving vragen](./assets/Pre-BriefVragen.png){align=left, width="300"}
 /// caption
 Pre-Brieving vragen
 ///
 
 Uit deze informatie zijn we verder gegaan met het maken van ideeën. Waar ik mee kwam is om eerst even een paar tekeningen te maken om te zien wat voor verschillende ideeën we zouden hebben die we konden combineren. Hier ben ik zelf voor een schets gaan maken in een cartoon form kijken naar de volgorde van de ervaring. Dus niet zo zeer wat er allemaal in zat maar om na te denken over hoe we ervoor konden zorgen dat een gebruiker na de ervaring zou nadenken over het gebruik van smart technologie.
 
-![Idee voor de ervarings volgorde](./assets/ScriptNotes.jpg){align=left}
+![Idee voor de ervarings volgorde](./assets/ScriptNotes.jpg){align=left, width="300"}
 /// caption
 Idee voor de ervarings volgorde
 ///
 
 Uit de ideeën zijn we 2 verschillende mini versies gaan maken van de kamer die we wouden gaan maken. Hiervoor had ik het idee om te splitten in 2 groupen, waarbij de andere N3 en ik een N2 in het team zouden hebben. De reden hiervoor was om zo de N2s mee te nemen in ons denk process en ook om te zien wat hun al wisten en waar ze hulp bij nodig zouden hebben. Ik heb toen met de N2 het volgende gemaakt, waarbij we zijn gaan kijken naar wat er allemaal aangesloten kon worden als een smart apparaat en wat er mogelijk gebruikt kon worden door ons in de ervaring.
 
-![Idee voor de ervarings volgorde](./assets/MiniDesign1.png){align=left}
+![Idee voor de ervarings volgorde](./assets/MiniDesign1.png){align=left, width="100"}
 /// caption
 Mini design 2
 ///
-![Idee voor de ervarings volgorde](./assets/MiniDesign2.png){align=right}
+![Idee voor de ervarings volgorde](./assets/MiniDesign2.png){align=right, width="100"}
 /// caption
 Mini design 2
 ///
