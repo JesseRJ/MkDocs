@@ -58,7 +58,7 @@ markdown_extensions:
       anchor_linenums: true
       line_spans: __span
       pygments_lang_class: true
-  - pymdownx.blocks.caption
+  # - pymdownx.blocks.caption
   - pymdownx.inlinehilite
   - pymdownx.snippets
   - pymdownx.superfences
@@ -72,10 +72,10 @@ markdown_extensions:
 
 extra:
   copyright: Copyright &copy;
-  alternate:
-    - name: Nederlands
-      link: /nl/
-      lang: nl
-    - name: English
-      link: /en/ 
-      lang: en
+  # alternate:
+  #   - name: Nederlands
+  #     link: /nl/
+  #     lang: nl
+  #   - name: English
+  #     link: /en/ 
+  #     lang: en

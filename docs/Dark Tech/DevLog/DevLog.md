@@ -4,8 +4,7 @@
 
 Dit was de eerste sprint waarin we de opzet van het project uitwilde werken en elkaar leerde kennen. Tijdens de sprint hebben we de basis van het project bedacht om het echt te bouwen in Sprint 2. Om deze basis te leggen hebben we een brainstorm sessie gedaan, een prototype gemaakt en een analyse gemaakt ter ondersteuing van een onderdeel van het project. Mijn analyse is [hier](../Analysis/Uninhabitability.md) te vinden.
 
-*INSERT VIDEO or FOTO(s)*
-<!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
+
 
 ### Wat heb ik gedaan?
 
@@ -21,7 +20,7 @@ Pre-Brieving vragen
 
 Uit deze informatie zijn we verder gegaan met het maken van ideeën. Waar ik mee kwam is om eerst even een paar tekeningen te maken om te zien wat voor verschillende ideeën we zouden hebben die we konden combineren. Hier ben ik zelf voor een schets gaan maken in een cartoon form kijken naar de volgorde van de ervaring. Dus niet zo zeer wat er allemaal in zat maar om na te denken over hoe we ervoor konden zorgen dat een gebruiker na de ervaring zou nadenken over het gebruik van smart technologie.
 
-![Idee voor de ervarings volgorde](./assets/){align=left}
+![Idee voor de ervarings volgorde](./assets/ScriptNotes.jpg){align=left}
 /// caption
 Idee voor de ervarings volgorde
 ///
@@ -55,8 +54,7 @@ Daarnaast ben ik blij met hoe ik het verder heb opgepakt al had er iets meer tij
 
 Tijdens Sprint 2 zijn we aan de slag gegaan met het verwerken van de ideeën om iets neer te kunnen zetten voor het event Society 5.0. Mijn taak hierin was het verzorgen van de lichten en het overzicht houden om klaar te zijn voor Society 5.0. Tijdens het event konden we een test uitvoeren met gebruikers en hebben we veel geleerd over wat er verbeterd kon worden aan de instalatie.
 
-*INSERT VIDEO or FOTO(s)*
-<video width="300" height="100"  controls> <source src="../assets/SocietyVid1.mp4" type="video/mp4"> </video>
+<video width="300" height="100"  controls> <source src="../DevLog/assets/Society5.0.mp4" type="video/mp4"> </video>
 
 ### Wat heb ik gedaan?
 
@@ -80,8 +78,12 @@ Van Society heb ik veel geleerd over dat field testen echt belangrijk is. Vanuit
 
 Sprint 3 was een sprint waarin we de test resultaten van Society 5.0 en extra ideeën zijn gaan uitwerken. De eerste week was een week waarin we vooral zijn gaan brainstormen en gaan bedenken wat we zouden verbeteren. De week daarna was om te focusen op de verbeterpunten en deze uit te werken tot iets dat getest kon worden in de 3de week. In deze week hadden we besloten om een test te doen met alle onderdelen bij elkaar. Dit was een test zonder gebruikers, omdat we eerst wouden weten of alles goed zou werken wat we hadden aangepast. In die week hebben we toen ook besloten om de komende 3 weken, waarvan er 1 van sprint 3 was en de andere 2 van sprint 4, te gebruiken om het eind provocatype neer te zetten en het advies rapport af te hebben.
 
-*INSERT VIDEO or FOTO(s)*
-<!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
+<video width="300" height="100"  controls> <source src="../DevLog/assets/AllComponentsWorkingCliped.mp4" type="video/mp4"> </video>
+
+![Kamer Indeling met Roomba](./assets/RoomSetup.jpg){align=left}
+/// caption
+Kamer Indeling met Roomba
+///
 
 ### Wat heb ik gedaan?
 
@@ -103,14 +105,28 @@ Waar ik nog wel iets meer aan kan werken is het balanseren van de project en de 
 
 ## Sprint 4
 
-
 *INSERT VIDEO or FOTO(s)*
 <!-- <video width="300" height="100"  controls> <source src="../Videos/.mp4" type="video/mp4"> </video> -->
 
 ### Wat heb ik gedaan?
 
+In Sprint 4 ben ik dieper gaan kijken naar de onderdelen die in de instalatie zijn geplaatst en deze te onderbouwen. Wat we geleerd hadden van Sprint 3 is dat we eigenlijk niet heel veel onderbouwing hadden voor de onderdelen die we in de instalatie hebben geplaatst. In het concept Creative Technologist gaat het eigenlijk juist om de onderbouwing en het onderzoek naar wat je allemaal in het project stopt. Nu hebben wij hier onderling wel aandacht aan besteed, maar niet uitgebreid genoeg dat er een goede onderbouwing was voor de opdracht gever waarom we voor bepaalde dingen hebben gekozen. Daarom focuste ik mij de laatste sprint op de volgende punten:
+
+1. Zorgen dat we nog extra tests doen om uit te zoeken wat er mogelijk nog mist/ kleine verbeter punten.
+2. Zorgen dat alle onderdelen aansluiten en werken in de instalatie
+3. Zorgen dat er onderbouwing is voor onderdelen in de instalatie beginnend bij de lichten.
+
+Punt 1, waar punt 2 er in het begin van de sprint erbij gekomen, was het de bedoeling dat we de eerste week van Sprint 4 zouden gaan testen met gebruikers. Helaas bleken er na wat merge requests en aanpassingen nog wat fouten in de code te zitten. Daarnaast was er door een team genoot een onderdeel niet afgemaakt en konen we dit niet toevoegen in de test. Hierdoor moesten we de eerste test uitstellen. In die tijd heb ik mij gefocust om het oplossen van de fouten en het her plannen van een test moment. Helaas is dit zelfde punt nog 2 keer gebeurd. Er was afgesproken om onderdelen af te hebben voor het test moment, maar dat was helaas niet gedaan en konden we niet testen. Er zijn ook wat andere fouten bijgekomen zoals het missen van een baterij of dat er software op een andere laptop moest worden geinstaleer om de instalatie ergens anders werkend te krijgen.
+
+Punt 3. Gedurend de Sprint ben ik bezig geweest met het onderbouwen van de onderdelen in de instalatie waarbij ik ben gegonnen met de lichten. Waar ik mij vooral op focuste in de onderbouwing was wat voor effect de lichten hadden, en of dit ook ons doel zou versterken in de installatie.
+
+Als laatste hebben we natuurlijk de eind oplevering. De rol die ik hierin heb genomen was......
 
 ### Wat heb ik geleerd?
+
+Wat ik in vooral heb geleerd is dat er altijd was mis gaat en je hiervoor rekening moet houden in een planning. Het was nu extra lastig ivm de Kerst vakantie waarbij de eindoplevering heel sim gelijk 1 dag na de vakantie was geplant, en er hierdoor geen extra tijd was om te testen. We hadden in Sprint 3 geprobeerd hier rekening mee te houden denkend dat alles zou werken, maar dit was helaas niet zo en moesten we dus in Sprint 4 een nieuwe planning maken. Hierdoor heb ik geleerd dat je altijd moet uitgaan dat er wat fout kan of zal gaan en dit in de planning mee moet nemen.
+
+Daarnaast heb ik geleerd...
 
 
 [Sprint Feedback](../DevLog/FeedBack.md#sprint-4)

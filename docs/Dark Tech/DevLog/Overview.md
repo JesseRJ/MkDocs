@@ -24,7 +24,7 @@ During Dark Tech i was assigned to the project called 'Punishing Home'. This pro
 ## Sprint Roadmap
 
 
-
+This was the very first sprint where we as a team had to start to get to know each other and had to begin with a direction for the project. During the Sprint we made the base concept of the provocatype we wanted to work on and did an individual analysis on a topic related to the project. For me that analysis was about uninhabitability and it can be found [here](../Analysis/Uninhabitability.md)
 
 
 # Sprint 1 - Design Process
