@@ -44,12 +44,12 @@ nav:
     # - About: Projects.md
   - Dark Tech: 
     - About: Dark Tech/About.md
-    # - Design Document: Dark Tech/DesignDocument.md
-    - Analysis:
-      - Ethical Analysis v2.0: Dark Tech/Analysis/Uninhabitability.md
     - DevLog: 
       - Mijn werk: Dark Tech/DevLog/DevLog.md
       - Feedback: Dark Tech/DevLog/FeedBack.md
+    - Analysis & Reports:
+      - Ethical Analysis (eng): Dark Tech/Analysis/Uninhabitability.md
+      # - Advies Raport: Dark Tech/Analysis/AdviesRaport.md
 
 markdown_extensions:
   - attr_list
@@ -64,6 +64,10 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
+      combine_header_slug: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
   - admonition
   - pymdownx.details
   - tables
@@ -72,3 +76,6 @@ markdown_extensions:
 
 extra:
   copyright: Copyright &copy;
+
+extra_css:
+  - Dark Tech/stylesheets/devlog.css
