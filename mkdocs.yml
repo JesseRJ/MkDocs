@@ -43,13 +43,13 @@ nav:
   # - Projects:
     # - About: Projects.md
   - Dark Tech: 
-    - About: Dark Tech/About.md
-    # - Design Document: Dark Tech/DesignDocument.md
-    - Analysis:
-      - Ethical Analysis v2.0: Dark Tech/Analysis/Uninhabitability.md
-    - DevLog: 
-      - Mijn werk: Dark Tech/DevLog/DevLog.md
-      - Feedback: Dark Tech/DevLog/FeedBack.md
+      - About: Dark Tech/About.md
+      - DevLog: Dark Tech/DevLog/DevLog.md
+      - Mijn kijk op Creative Technologist: Dark Tech/DevLog/KijkOpCreativeTechnologist.md
+      - Feedback & Reflectie: Dark Tech/DevLog/FeedBack.md
+      - Analyse & Rapporten:
+          - Analyse: Dark Tech/Analysis/Uninhabitability.md
+          - Adviesrapport: Dark Tech/Analysis/Adviesrapport.md
 
 markdown_extensions:
   - attr_list
@@ -64,6 +64,10 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
+      combine_header_slug: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
   - admonition
   - pymdownx.details
   - tables
@@ -72,10 +76,9 @@ markdown_extensions:
 
 extra:
   copyright: Copyright &copy;
-  alternate:
-    - name: Nederlands
-      link: /nl/
-      lang: nl
-    - name: English
-      link: /en/ 
-      lang: en
+
+extra_css:
+  - Dark Tech/stylesheets/devlog.css
+
+extra_javascript:
+  - Dark Tech/javascripts/dynamic-toc.js
