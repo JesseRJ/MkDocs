@@ -213,10 +213,28 @@ Tijdens de studio heb ik feedback ontvangen van mijn werk- en projectgroep. Per 
 
     ### Ontvangen feedback
 
-    !!! info "Nog aan te vullen"
+    !!! quote "Feedback zoals ontvangen"
 
-        De feedback van Sprint 4 is nog niet opgenomen.
+        ***FEEDBACK ALS BULIT POINTS***
+
+    !!! success "Zichtbare vooruitgang"
+
+        ***WAT HAAL IK UIT DE FEEDBACK***
+
+    ??? note "Mijn reflectie op de feedback"
+
+        ***REFLECTIE OP DE FEEDBACK***
 
     ### Mijn actieplan
 
-    <!-- Voeg hier na de feedbackronde je reflectie en concrete vervolgacties toe. -->
+    <div class="grid cards" markdown="1">
+
+    -   ***ACTIE PLAN BESCRIJVING***
+
+        ***ACTIE PLAN KORT UITGELEGD***
+
+    </div>
+
+    ??? note "Uitgebreid actieplan"
+
+        ***ACTIE PLAN UITGEBREID GESCHREVEN***

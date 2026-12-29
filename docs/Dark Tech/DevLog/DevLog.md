@@ -338,14 +338,6 @@
 
     [← Vorige sprint](#devlog-sprint-3){ .md-button }
 
-    [Wat Neem ik Mee van Creative technologist →](#wat-ik-meeneem-van-de-werkwijze-creative-technologist){ .md-button .md-button--primary }
+    [Wat Neem ik Mee van Creative technologist →](./KijkOpCreativeTechnologist.md){ .md-button .md-button--primary }
 
     </div>
-
-## Wat ik Meeneem van de Werkwijze Creative Technologist
-
-Voor mij was dit de eerste keer dat ik iets over het concept Creative Technologist hoorde, en ik moest (en nogsteeds) er nog veel van leren. Voor mij was het een mooi moment om dieper te gaan kijken naar hoe we vanaf het begin en tijdens de ontwikkeling op een ethische manier kijken naar technologie. Waar ik eerst raar naar keek ben ik er anders over na gaan denken en moet ik het geen concept, maar een werkwijze noemen. De werkwijze, voor mij, is vooral dat het gericht is op hoe je naar onderdelen van een product kijkt tijdens de ontwikkeling en hoe je test of wat je toevoegd ook daadwerkelijk waarde heeft met het doel dat je wil bereiken. Daarnaast is het ook belangrijk dat je gaat kijken naar hoe dat doel, kan bereiken maar wel ervoor zorgt dat je de gebruiker uiteindelijk niet beschadigd, door bijv. hun privacy te schenden. 
-
-De werkwijze Creative Technologist is wel een oogopener geweest op het gebeid van wat wij allemaal in de technologie van nu laten stoppen dat ons eigenlijk schade toe kan brengen of onze waardes overschreid. Maar past dit nou echt in de richting van de opleiding ICT? Dat vind ik dan weer niet. In mijn eigen ervaring en kijkend naar ander ICT werk zie ik het er niet volledig inpassen. Wat ik volgens mij 9/10 ICTers doen is eigenlijk alleen het ontwikkel gedeelte, maar de werkwijze focust zich, voor zover ik het ken, zwaarder op het design. Het onwtwerpen van een design vind ik dan weer niet binnen het kader van wat de meeste ICTers doen passen en zie ik dus ook niet helemaal de toegevoegde waarde van de werwijze binnen mijn eigen werk veld en dat van de meeste ICT banen.
-
-Wat ik wel mee neem is dat we voorzichtiger moeten zijn met wat wij accepteren als het gaat om de technologische voortgang en wat wij allemaal vrij geven om dit te doen. Ik neem ook in mijn eigenwerk mee dat ik meer moet gaan kijken in hoe ik dingen ontwikkel, en of ik toch een verschil kan maken terwijl ik zelf niet het design van het product maak.
