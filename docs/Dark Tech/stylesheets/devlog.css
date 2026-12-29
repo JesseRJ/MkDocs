@@ -1,0 +1,152 @@
+.md-typeset .devlog-split,
+.md-typeset .devlog-gallery {
+  display: grid;
+  gap: 1.2rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+.md-typeset .devlog-split { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.md-typeset .devlog-right { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.md-typeset .devlog-right figure { grid-column: 2; grid-row: 1; }
+.md-typeset .devlog-right p { grid-column: 1; grid-row: 1; }
+.md-typeset .devlog-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.md-typeset .devlog-split p,
+.md-typeset .devlog-split figure,
+.md-typeset .devlog-gallery figure { margin: 0; max-width: 100%; }
+.md-typeset .devlog-feature { width: 100%; max-width: 36rem; margin: 1.5rem auto; }
+.md-typeset :is(.devlog-split, .devlog-gallery, .devlog-feature) :is(img, video) {
+  display: block; width: 100%; height: auto; border-radius: .4rem;
+}
+.md-typeset :is(.devlog-split, .devlog-gallery, .devlog-feature) figcaption {
+  margin: .4rem auto 0; font-size: .75rem; text-align: center; opacity: .8;
+}
+@media (max-width: 600px) {
+  .md-typeset .devlog-split, .md-typeset .devlog-gallery { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .devlog-split figure, .md-typeset .devlog-split p { grid-column: 1; grid-row: auto; }
+  .md-typeset .devlog-split p { order: -1; }
+}
+
+/* Portrait video — centred, with native fullscreen controls. */
+.md-typeset .devlog-portrait {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  clear: both;
+  width: 100%;
+  margin: 20px auto;
+  text-align: center;
+}
+.md-typeset .devlog-portrait video {
+  display: block;
+  height: 300px !important;
+  width: auto !important;
+  max-width: 100%;
+  max-height: none !important;
+  margin: 0 auto !important;
+  object-fit: contain;
+  position: static !important;
+  float: none !important;
+  border-radius: 8px;
+}
+.md-typeset .devlog-portrait video:fullscreen {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  border-radius: 0;
+  object-fit: contain;
+}
+.md-typeset .devlog-portrait p {
+  font-size: .75rem;
+  opacity: .8;
+  margin: .4rem 0 0;
+}
+
+/* Project timeline — links jump to the original sprint headings. */
+.md-typeset .devlog-timeline {
+  margin: 1.5rem 0 2.5rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .6rem;
+}
+.md-typeset .devlog-timeline > ul {
+  list-style: none;
+  padding: 0 0 0 1.15rem;
+  margin: .2rem 0;
+  border-left: 2px solid var(--md-typeset-a-color);
+}
+.md-typeset .devlog-timeline > ul > li {
+  list-style: none;
+  position: relative;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+.md-typeset .devlog-timeline > ul > li:last-child { margin-bottom: 0; }
+.md-typeset .devlog-timeline > ul > li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.15rem - 6px);
+  top: .56em;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--md-default-bg-color);
+  background: var(--md-typeset-a-color);
+  box-sizing: border-box;
+}
+.md-typeset .devlog-sprint-subtitle {
+  margin: -.6em 0 1.2em;
+  color: var(--md-default-fg-color--light);
+  font-size: 1.05em;
+  font-weight: 500;
+}
+
+/* Keep the native Zensical cards in a compact two-column layout. */
+.md-typeset .devlog-overview {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+  margin: 1rem 0 1.6rem;
+}
+.md-typeset .devlog-overview > ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+}
+.md-typeset .devlog-overview > ul > li {
+  border-radius: .45rem;
+  overflow-wrap: anywhere;
+}
+.md-typeset .devlog-overview > ul > li strong:first-child {
+  color: var(--md-typeset-a-color);
+}
+.md-typeset .devlog-overview > ul > li > p:last-child { margin-bottom: 0; }
+
+@media (max-width: 600px) {
+  .md-typeset .devlog-overview,
+  .md-typeset .devlog-overview > ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .md-typeset .devlog-portrait video:not(:fullscreen) {
+    max-height: 65vh !important;
+  }
+}
+
+/* Previous/next links at the end of each native Zensical sprint tab. */
+.md-typeset .devlog-sprint-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  padding-top: 1rem;
+  margin: 1.5rem 0 .5rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset .devlog-sprint-nav > p { margin: 0; }
+.md-typeset .devlog-sprint-nav > p:last-child { margin-left: auto; }
+@media (max-width: 480px) {
+  .md-typeset .devlog-sprint-nav > p { flex: 1 1 100%; }
+  .md-typeset .devlog-sprint-nav .md-button {
+    display: block;
+    text-align: center;
+  }
+}
